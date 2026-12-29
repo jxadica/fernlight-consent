@@ -1,0 +1,6 @@
+CookieConsent (npm package: vanilla-cookieconsent) 3.1.0
+Author:  Orest Bida
+Source:  https://github.com/orestbida/cookieconsent
+License: MIT. The full text ships with the package.
+
+It is installed from npm as a dependency and used unmodified.

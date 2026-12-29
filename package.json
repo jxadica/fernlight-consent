@@ -1,0 +1,50 @@
+{
+  "name": "fernlight-consent",
+  "version": "1.0.0",
+  "description": "Cookie consent for any website or React app, with consent-gated Google Ads and campaign attribution.",
+  "type": "module",
+  "license": "GPL-2.0-or-later",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/core.js"
+    },
+    "./react": {
+      "types": "./src/react.d.ts",
+      "default": "./src/react.js"
+    },
+    "./styles.css": "./src/styles.css"
+  },
+  "files": [
+    "src",
+    "logo.svg",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "scripts": {
+    "dev": "vite demo",
+    "build": "vite build demo",
+    "preview": "vite preview demo",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off"
+  },
+  "dependencies": {
+    "vanilla-cookieconsent": "3.1.0"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Fernlight Consent">
+  <path d="M8 56C8 28 26 10 56 8c-2 30-20 48-48 48z" fill="#1f6f4a"/>
+  <path d="M12 52 46 18" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <text x="68" y="34" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" fill="#1f6f4a">fernlight</text>
+  <text x="69" y="55" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3" fill="#6b7280">CONSENT</text>
+</svg>
